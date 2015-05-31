@@ -8,7 +8,7 @@ This wiki contains supplementary, quickly-changing documentation about Gnofract 
 
 [Running on Mac OS X](RunningOnMacOSX) - steps to run Gnofract 4D on a Mac. 
 
-[FAQ] - other questions 
+[FAQ](FAQ) - other questions 
 
 [Using Sun CC on Solaris](Running_Gnofract4D_with_Sun_CC_(Solaris,_Linux)) 
 
