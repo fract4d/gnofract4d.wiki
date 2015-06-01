@@ -1,5 +1,3 @@
-[TOC]
-
 ## Q: When I try to compile Gnofract 4D why do I get this error?
     
      Traceback (most recent call last):
@@ -8,7 +6,7 @@
      ImportError: No module named distutils.core
     
 
-## A: Python-devel is not installed
+### A: Python-devel is not installed
 
 I've seen this on SuSE, where they split the distutils module into a separate python-devel package which is not installed by default. Personally I think that's a really bad idea, but c'est la vie. To compile Gnofract 4D successfully on SuSE linux, you must have these packages installed beyond the defaults: 
 
@@ -31,11 +29,7 @@ Install those using YaST then try compiling again.
      No package 'gconf-2.0' found
      Possibly you don't have one of these installed: 'gconf-2.0'.
     
-
-  
-
-
-## A: libgconf2-dev is not installed
+### A: libgconf2-dev is not installed
 
 You need to install the libgconf2-dev package, which is required to build programs which use gconf. Newer versions will still compile if you don't have gconf2-devel, but they will be unable to pick up your browser settings from gconf. 
 
@@ -45,13 +39,13 @@ You need to install the libgconf2-dev package, which is required to build progra
      error: command 'gcc' failed with exit status 1
     
 
-## A: You have the C compiler installed, but not the C++ compiler.
+### A: You have the C compiler installed, but not the C++ compiler.
 
 You need to install the g++ (sometimes called gcc-c++) package, which is required to build C++ programs. 
 
 ## Q: When I run setup.py, how come I get messages about 'NO JPEG HEADERS FOUND'?
 
-## A: Jpeg headers are not installed
+### A: Jpeg headers are not installed
 
 Gnofract4D contains some optional functionality - the compiled version always contains it, but if you compile it yourself, Gnofract4D will try to detect the things it needs to build that optional functionality. If it can't find it, Gnofract4D will still compile and work (though some unit tests will fail) but won't contain that ability. To fix this, you need to install the right libraries and headers. 
 
@@ -64,12 +58,12 @@ The relevant pieces are: 1) PNG headers. The package containing these is usually
      fract4d/c/fract4dmodule.cpp:14:20: error: Python.h: No such file or directory
     
 
-## A: You don't have the headers for Python installed.
+### A: You don't have the headers for Python installed.
 
 They are usually in a package called 'python-dev' or similar. 
 
 ## Q: I installed the Jpeg/PNG headers, but setup.py still complains it can't find them. What gives?
 
-## A: This is a known issue with Ubuntu and it's derivatives version 11.10 and higher
+### A: This is a known issue with Ubuntu and it's derivatives version 11.10 and higher
 
 You are missing the package 'pkg-config'. If you are missing this then you may also be missing 'build-essential' which is Canonical's recommended way to install the basic development tools for Ubuntu. 
