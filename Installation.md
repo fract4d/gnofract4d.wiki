@@ -12,9 +12,12 @@ Unpack the package with:
 
 If this doesn't work, see [Compiler Problems](CompilerProblems) 
 
-You can either run the package locally with "./gnofract4d" or install it with "./setup.py install" **** Dependencies:** To compile, you will need Python 2.6 or higher (but not Python 3.x), a C++ compiler such as g++, and header files for GTK2 and Python. Headers for Jpeglib and libpng are optional, but highly recommended - without them you can only use the extremely basic TGA file format.**
+You can either run the package locally with "./gnofract4d" or install it with "./setup.py install" 
 
-At runtime, you'll need PyGTK 2.12 or higher, and a C compiler. 
+##Dependencies
+To compile, you will need Python 2.6 or higher (but not Python 3.x), a C++ compiler such as g++, and header files for GTK2 and Python. Headers for Jpeglib and libpng are optional, but highly recommended - without them you can only use the extremely basic TGA file format.
+
+At runtime, you'll need PyGTK 2.12 or higher, and a C compiler (because that gets invoked to compile the fractal formula you've written).
 
 # Binary packages
 
