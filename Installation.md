@@ -30,3 +30,7 @@ See [RunningOnMacOSX]
 # FreeBSD
 
 Either build from source (see above) or an earlier version of Gnofract 4D is available in the ports tree. 
+
+# Ubuntu 15.04
+
+before running ./setup.py install python-dev.  Either find it in synaptic, or run "sudo apt-get install python-dev" from the command line.
