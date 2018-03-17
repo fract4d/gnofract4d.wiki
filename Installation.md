@@ -37,5 +37,5 @@ before running "./setup.py" build install python-dev.  Either find it in synapti
 
 # Ubuntu 16.04 and later supported releases
 
-you can install pre-build packages, following the instructions given there, from this PPA:
+You can install pre-build packages, following the instructions given there, from this PPA:
 https://launchpad.net/~renbag/+archive/ubuntu/gnofract4d
