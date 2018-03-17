@@ -34,3 +34,8 @@ Either build from source (see above) or an earlier version of Gnofract 4D is ava
 # Ubuntu 15.04
 
 before running "./setup.py" build install python-dev.  Either find it in synaptic, or run "sudo apt-get install python-dev" from the command line.
+
+# Ubuntu 16.04 and later supported releases
+
+you can install pre-build packages, following the instructions given there, from this PPA:
+https://launchpad.net/~renbag/+archive/ubuntu/gnofract4d
