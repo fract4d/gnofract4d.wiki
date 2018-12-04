@@ -12,4 +12,4 @@ This wiki contains supplementary, quickly-changing documentation about Gnofract 
 
 [Using Sun CC on Solaris](Running_Gnofract4D_with_Sun_CC_(Solaris,_Linux)) 
 
-[Galleries_and_Examples](Galleries and Examples) 
+[Galleries and Examples](Galleries-and-Examples) 
